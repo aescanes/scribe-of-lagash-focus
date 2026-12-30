@@ -3,24 +3,20 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Minimum Obsidian version](https://img.shields.io/badge/obsidian-%E2%89%A51.10.0-8b6cef)
 
-An [Obsidian](https://obsidian.md) plugin that helps writers **concentrate on
-their work and remove distractions** with a distraction-free focus view and four
-focus modes. It is part
-of the **Scribe of Lagash** series, a set of independent, focused tools for
-planning and writing stories in Obsidian.
+Write without distractions in [Obsidian](https://obsidian.md): one click hides everything except your page.
 
-<img src="docs/images/typewriter-mode.png" alt="Focus mode">
+<img src="docs/images/focus-demo.gif" alt="Writing a scene in focus mode, then switching themes">
 
-## Thank you
+- **Four focus modes**: Distraction-free, Typewriter, Spotlight and Deep work
+- **Four page themes**, without touching your Obsidian theme
+- **Optional key sounds**, recorded from a real mechanical keyboard
+- **No red squiggles** under invented names while you write
 
-If this plugin helps your writing, you can support its development
-[buying me a coffee on Ko-fi](https://ko-fi.com/O3J528W3FZ)
+Part of the [Scribe of Lagash](https://aescanes.github.io/scribe-of-lagash-website/) series for writers, along with [Visualization](https://community.obsidian.md/plugins/scribe-of-lagash-visualization) and [Goals and Stats](https://community.obsidian.md/plugins/scribe-of-lagash-goals-stats). Use one, or all three together.
 
-<div align="left">
+## Try it first
 
-[![Buy me a coffee](https://raw.githubusercontent.com/aescanes/scribe-of-lagash-focus/main/assets/images/buy-me-a-coffee.png)](https://ko-fi.com/O3J528W3FZ)
-
-</div>
+**Want to try it first?** Download the [demo vault](https://github.com/aescanes/scribe-of-lagash-demo-vault/releases/latest/download/scribe-of-lagash-demo-vault.zip): *Alice in Wonderland*, already set up with all three Scribe of Lagash plugins. Unzip it and choose **Open folder as vault** in Obsidian.
 
 ## Installation
 
@@ -31,29 +27,6 @@ You can install it from the
 or download `main.js`, `manifest.json`, and `styles.css` from the
 [latest release](https://github.com/aescanes/scribe-of-lagash-focus/releases/latest)
 and copy them into `<vault>/.obsidian/plugins/scribe-of-lagash-focus/`.
-
-## Scribe of Lagash Plugins
-
-**Scribe of Lagash** is a series of independent, single-concern Obsidian
-plugins for planning and writing stories:
-
-- **[Scribe of Lagash - Visualization](https://community.obsidian.md/plugins/scribe-of-lagash-visualization)** ([github repository](https://github.com/aescanes/scribe-of-lagash-visualization)) —
-  helps writers visualize their chapters and scenes.
-- **[Scribe of Lagash - Goals and Stats](https://community.obsidian.md/plugins/scribe-of-lagash-goals-stats)** ([github repository](https://github.com/aescanes/scribe-of-lagash-goals-stats)) —
-  helps writers set goals and see detailed statistics for their story.
-- **[Scribe of Lagash - Focus](https://community.obsidian.md/plugins/scribe-of-lagash-focus)** ([github repository](https://github.com/aescanes/scribe-of-lagash-focus)) —
-  helps writers focus on their work and remove distractions.
-
-Each plugin works fine on its own, and none requires another, but they are
-designed to complement each other and work best together.
-
-Learn more about the series on the
-[Scribe of Lagash website](https://aescanes.github.io/scribe-of-lagash-website/).
-
-### About the name
-
-"Scribe" is the writer at the center of every plugin in the series, and
-"Lagash" nods to _Nippur de Lagash_, the classic Argentine comic.
 
 ## Features
 
@@ -197,9 +170,39 @@ method (for example, accents or CJK) are silent. Sounds play only in the note's
 editor, only while focus mode is on, and are embedded in the plugin, so nothing
 is downloaded.
 
+## Scribe of Lagash Plugins
+
+**Scribe of Lagash** is a series of independent, single-concern Obsidian
+plugins for planning and writing stories:
+
+- **[Scribe of Lagash - Visualization](https://community.obsidian.md/plugins/scribe-of-lagash-visualization)** ([github repository](https://github.com/aescanes/scribe-of-lagash-visualization)) —
+  helps writers visualize their chapters and scenes.
+- **[Scribe of Lagash - Goals and Stats](https://community.obsidian.md/plugins/scribe-of-lagash-goals-stats)** ([github repository](https://github.com/aescanes/scribe-of-lagash-goals-stats)) —
+  helps writers set goals and see detailed statistics for their story.
+- **[Scribe of Lagash - Focus](https://community.obsidian.md/plugins/scribe-of-lagash-focus)** ([github repository](https://github.com/aescanes/scribe-of-lagash-focus)) —
+  helps writers focus on their work and remove distractions.
+
+Each plugin works fine on its own, and none requires another, but they are
+designed to complement each other and work best together.
+
+Learn more about the series on the
+[Scribe of Lagash website](https://aescanes.github.io/scribe-of-lagash-website/).
+
+### About the name
+
+"Scribe" is the writer at the center of every plugin in the series, and
+"Lagash" nods to _Nippur de Lagash_, the classic Argentine comic.
+
 ## Planned next
 
 - Session extras that pair with Goals and Stats, such as a timer.
+
+## Support
+
+If this plugin helps your writing, you can support its development by
+[buying me a coffee on Ko-fi](https://ko-fi.com/O3J528W3FZ).
+
+[![Buy me a coffee](https://raw.githubusercontent.com/aescanes/scribe-of-lagash-focus/main/assets/images/buy-me-a-coffee.png)](https://ko-fi.com/O3J528W3FZ)
 
 ## Development
 
